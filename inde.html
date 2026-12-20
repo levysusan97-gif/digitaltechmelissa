@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melissa Zamorano Levy | Tecnóloga en Informática Biomédica y Salud Digital</title>
+<meta name="description" content="Tecnóloga en Informática Biomédica y TENS. Consultoría funcional HIS, salud digital e interoperabilidad HL7-FHIR.">
+<meta property="og:title" content="Melissa Zamorano Levy | Informática Biomédica y Salud Digital">
+<meta property="og:description" content="Consultoría funcional HIS, salud digital e interoperabilidad HL7-FHIR.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://digitalhealthmelissa.netlify.app/img_perfil.png">
+<meta name="theme-color" content="#0a0714">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a2540;--navy2:#123a63;--sky:#bfe6f7;--teal:#14b8a6;--teal-d:#0d7f74;--white:#fff;--mist:#f2f8fb;--ink:#14243a;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 1.05rem/1.65 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0 0 .6em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.skip{position:absolute;left:-999px;background:var(--white);padding:.6rem 1rem;z-index:20}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.narrow{max-width:720px}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.25rem;background:rgba(10,37,64,.96);color:var(--white)}
+.brand{font:700 1.2rem Sora,sans-serif;text-decoration:none;border:2px solid var(--teal);border-radius:10px;padding:.15rem .6rem}
+#menu{display:flex;gap:1.4rem}
+#menu a{text-decoration:none;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+#menu a:hover,#menu a.active{border-color:var(--teal)}
+.menu-btn{display:none;background:none;color:inherit;border:1px solid var(--sky);border-radius:8px;padding:.4rem .9rem;font:inherit}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:var(--white);padding:4.5rem 0 0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center;padding-bottom:3.5rem}
+.role{color:var(--teal);font-weight:600;margin:0 0 .5rem}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:.3em}
+.spec{color:var(--sky);font-weight:600}
+.lead{max-width:56ch;color:#dbe9f3}
+.photo{margin:0;justify-self:center}
+.photo img{width:min(300px,70vw);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--teal);box-shadow:0 0 0 10px rgba(20,184,166,.15)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--teal);transition:background .2s,color .2s}
+.btn.primary{background:var(--teal);color:var(--navy)}
+.btn.primary:hover{background:var(--white);border-color:var(--white)}
+.btn.ghost{color:var(--white)}
+.btn.ghost:hover{background:var(--teal);color:var(--navy)}
+.btn.ghost.dark{color:var(--navy);border-color:var(--teal-d)}
+.btn.ghost.dark:hover{background:var(--teal-d);color:var(--white)}
+.ecg{display:block;width:100%;height:70px}
+.ecg path{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-linejoin:round;stroke-dasharray:1800;stroke-dashoffset:1800;animation:draw 3.5s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.section{padding:4.5rem 0}
+.alt{background:var(--mist)}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--navy)}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.checks li{padding-left:2rem;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:.45em;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l3 3 5-6' fill='none' stroke='%230a2540' stroke-width='2'/%3E%3C/svg%3E") center/100%}
+.cards{display:grid;gap:1.4rem}
+.three{grid-template-columns:repeat(3,1fr)}
+.two{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--white);border:1px solid #d6e6ee;border-top:4px solid var(--teal);border-radius:var(--r);padding:1.6rem;box-shadow:0 6px 20px rgba(10,37,64,.06)}
+.card h3{font-size:1.2rem;color:var(--navy)}
+.card p{margin:0}
+.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{background:var(--mist);border:1px solid #cfe3ec;border-radius:999px;padding:.25rem .8rem;font-size:.95rem}
+.feature{border-top-color:var(--navy)}
+.feature .tags{margin:1.2rem 0}
+.badge{display:inline-block!important;background:var(--navy);color:var(--sky);border-radius:999px;padding:.2rem .9rem;font-size:.9rem;font-weight:600;margin-bottom:1rem!important}
+.note{color:#4a5f75;font-size:.95rem}
+.contact{background:var(--navy);color:var(--white)}
+.contact h2{color:var(--white)}
+.contact-list{list-style:none;padding:0;margin:0 0 1.6rem;display:grid;gap:.5rem;font-size:1.15rem}
+.contact-list a{color:var(--sky)}
+footer{background:#061a2e;color:var(--sky);text-align:center;padding:2rem 1rem}
+footer p{margin:.1rem 0}
+@media (max-width:820px){
+  .hero-grid,.three,.two{grid-template-columns:1fr}
+  .photo{order:-1}
+  .menu-btn{display:block}
+  #menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--navy);padding:.5rem 1.25rem 1rem}
+  #menu.open{display:flex}
+  #menu a{padding:.7rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ecg path{animation:none;stroke-dashoffset:0}
+  .btn{transition:none}
+}
+.lead-dark{max-width:68ch;margin:0 0 1.6rem}
+#tens .actions{margin-top:1.6rem}
+
+
+.timeline{list-style:none;margin:1rem 0 0;padding:0 0 0 1.2rem;border-left:3px solid var(--cyan)}
+.timeline li{position:relative;padding:0 0 1.3rem .4rem}
+.timeline li::before{content:"";position:absolute;left:-1.62rem;top:.35rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(0,224,192,.25)}
+.timeline h4{margin:.1rem 0 .2rem;font:600 1rem Sora,sans-serif;color:var(--navy)}
+.timeline p{font-size:.97rem}
+.when{font-weight:600;color:var(--teal-d);font-size:.92rem}
+.sub{margin:2.2rem 0 1rem;color:var(--navy)}
+.contact .actions{margin-top:1.2rem}
+/* ===== Versión viva: color y movimiento ===== */
+:root{--navy:#061a3a;--navy2:#0b3a8f;--sky:#aeeaff;--teal:#00e0c0;--teal-d:#007f8a;--cyan:#00c8ff;--blue:#1e6bff;--mist:#eaf8ff}
+.hero{background:linear-gradient(120deg,#061a3a,#0b3a8f,#0a7fb8,#00b8a9,#0b3a8f,#061a3a);background-size:400% 400%;animation:flow 18s ease-in-out infinite}
+@keyframes flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
+.hero::before{width:340px;height:340px;background:var(--cyan);top:-80px;right:8%;animation:float 9s ease-in-out infinite}
+.hero::after{width:280px;height:280px;background:var(--teal);bottom:40px;left:-60px;animation:float 11s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-30px)}}
+.hero .wrap,.ecg{position:relative;z-index:1}
+.hero h1{background:linear-gradient(90deg,#fff,var(--sky),var(--teal),#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.role{color:var(--teal)}
+.photo{position:relative;padding:8px;border-radius:50%;background:conic-gradient(var(--cyan),var(--teal),var(--blue),var(--cyan));animation:spin 8s linear infinite}
+.photo img{border:6px solid var(--navy);box-shadow:none;animation:spin 8s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ecg path{stroke:var(--teal);stroke-width:3;stroke-dasharray:400 1400;stroke-dashoffset:1800;animation:pulse 3.2s linear infinite;filter:drop-shadow(0 0 6px var(--teal))}
+@keyframes pulse{to{stroke-dashoffset:0}}
+.btn.primary{background:linear-gradient(90deg,var(--teal),var(--cyan));border-color:transparent;color:var(--navy);box-shadow:0 6px 18px rgba(0,224,192,.4);transition:transform .2s,box-shadow .2s}
+.btn.primary:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 10px 26px rgba(0,200,255,.55);background:linear-gradient(90deg,var(--cyan),var(--teal))}
+.btn.ghost{transition:transform .2s,background .2s,color .2s}
+.btn.ghost:hover{transform:translateY(-3px)}
+h2{background:linear-gradient(90deg,var(--navy2),var(--blue),var(--teal-d));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.contact h2{background:linear-gradient(90deg,#fff,var(--teal));-webkit-background-clip:text;background-clip:text}
+.card{transition:transform .3s,box-shadow .3s;border-top:5px solid var(--cyan);border-image:linear-gradient(90deg,var(--blue),var(--cyan),var(--teal)) 1;border-radius:0}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(30,107,255,.22)}
+.feature{background:linear-gradient(160deg,#fff,var(--mist))}
+.tags li{transition:transform .2s,background .2s,color .2s;border-color:var(--cyan)}
+.tags li:nth-child(3n+1){background:#dff6ff}
+.tags li:nth-child(3n+2){background:#d9fbf4}
+.tags li:nth-child(3n){background:#e4ecff}
+.tags li:hover{transform:scale(1.1) rotate(-2deg);background:var(--blue);color:#fff}
+.badge{background:linear-gradient(90deg,var(--blue),var(--teal));color:var(--navy);animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 8px rgba(0,224,192,.25)}}
+.alt{background:linear-gradient(180deg,var(--mist),#e3f3ff)}
+.contact{background:linear-gradient(120deg,#061a3a,#0b3a8f,#00a3b4);background-size:300% 300%;animation:flow 14s ease-in-out infinite}
+.checks li::before{animation:glow 3s ease-in-out infinite}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .hero,.contact,.hero::before,.hero::after,.hero h1,.photo,.photo img,.ecg path,.badge,.checks li::before{animation:none}
+  .ecg path{stroke-dasharray:none;stroke-dashoffset:0}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .card,.btn,.tags li{transition:none}
+}
+
+/* ===== Más color e imágenes ===== */
+:root{--violet:#6a3df0;--coral:#ff5d8f;--amber:#ffb400;--green:#19c37d}
+.hero{background-image:linear-gradient(120deg,#061a3a,#2b2fb8,#0a7fb8,#00c2a8,#6a3df0,#061a3a)}
+.photo-wrap{position:relative;margin:0;justify-self:center}
+.photo-wrap .photo{justify-self:auto}
+.cruz{position:absolute;right:-14px;bottom:-8px;width:92px;height:auto;filter:drop-shadow(0 6px 12px rgba(0,0,0,.35));animation:float 6s ease-in-out infinite}
+.banner{display:block;width:100%;height:auto;border-radius:20px;margin:0 0 2rem;box-shadow:0 14px 34px rgba(30,107,255,.25);border:3px solid var(--cyan)}
+.acred{display:block;width:120px;height:auto;margin:.2rem 0 .8rem;border-radius:10px}
+.epti{display:block;width:110px;height:auto;margin-top:1rem;border-radius:12px}
+#sobre-mi{background:linear-gradient(180deg,#fff,#e3f6ff)}
+#experiencia{background:linear-gradient(180deg,#f1ecff,#e1f3ff)}
+#competencias{background:linear-gradient(180deg,#fff,#e6fbf5)}
+#proyectos{background:linear-gradient(135deg,#e8efff,#e0fbf6)}
+#formacion{background:linear-gradient(180deg,#fff,#fff0f5)}
+h2::after{content:"";display:block;height:5px;width:70%;margin-top:.35rem;border-radius:5px;background:linear-gradient(90deg,var(--blue),var(--teal),var(--amber))}
+.contact h2::after{background:linear-gradient(90deg,var(--teal),var(--amber),var(--coral))}
+.cards>.card:nth-child(4n+1){border-image:linear-gradient(90deg,var(--blue),var(--cyan)) 1;background:linear-gradient(180deg,#eef5ff,#fff 60%)}
+.cards>.card:nth-child(4n+2){border-image:linear-gradient(90deg,var(--teal),var(--green)) 1;background:linear-gradient(180deg,#e8fbf5,#fff 60%)}
+.cards>.card:nth-child(4n+3){border-image:linear-gradient(90deg,var(--violet),var(--coral)) 1;background:linear-gradient(180deg,#f3efff,#fff 60%)}
+.cards>.card:nth-child(4n){border-image:linear-gradient(90deg,var(--amber),var(--coral)) 1;background:linear-gradient(180deg,#fff6e3,#fff 60%)}
+.card h3{color:var(--navy2)}
+.tags li:nth-child(5n+1){background:#dbeaff;border-color:var(--blue)}
+.tags li:nth-child(5n+2){background:#d3faf1;border-color:var(--teal)}
+.tags li:nth-child(5n+3){background:#ece5ff;border-color:var(--violet)}
+.tags li:nth-child(5n+4){background:#ffe3ec;border-color:var(--coral)}
+.tags li:nth-child(5n){background:#fff1cc;border-color:var(--amber)}
+.tags li:hover{background:var(--violet);color:#fff;border-color:var(--violet)}
+.timeline{border-left-color:var(--violet)}
+.timeline li:nth-child(4n+1)::before{background:var(--blue)}
+.timeline li:nth-child(4n+2)::before{background:var(--teal)}
+.timeline li:nth-child(4n+3)::before{background:var(--coral)}
+.timeline li:nth-child(4n)::before{background:var(--amber)}
+.when{color:var(--violet)}
+.btn.primary:nth-of-type(2){background:linear-gradient(90deg,var(--violet),var(--coral));color:#fff}
+.btn.ghost.dark{border-color:var(--violet);color:var(--violet)}
+.btn.ghost.dark:hover{background:var(--violet);color:#fff}
+.badge{background:linear-gradient(90deg,var(--violet),var(--coral));color:#fff}
+@media (max-width:820px){.photo-wrap{order:-1}}
+@media (prefers-reduced-motion:reduce){.cruz{animation:none}}
+
+/* ===== Tema oscuro morado ===== */
+:root{color-scheme:dark;--bg:#140a2e;--bg2:#1d1045;--ink:#e9e4ff;--muted:#bdb0e3}
+body{background:var(--bg);color:var(--ink)}
+.nav{background:rgba(20,10,46,.95);border-bottom:1px solid rgba(106,61,240,.5)}
+.hero{background-image:linear-gradient(120deg,#140a2e,#2a1070,#4b1fa8,#6a3df0,#2a1070,#140a2e)}
+#sobre-mi{background:linear-gradient(180deg,#140a2e,#1d1045)}
+#experiencia{background:linear-gradient(180deg,#1d1045,#2a1366)}
+#competencias{background:linear-gradient(180deg,#2a1366,#1a0e3f)}
+#proyectos{background:linear-gradient(135deg,#1a0e3f,#2b1470,#12304f)}
+#formacion{background:linear-gradient(180deg,#12304f,#1d1045)}
+.contact{background-image:linear-gradient(120deg,#1d1045,#4b1fa8,#a02a8f,#4b1fa8,#1d1045)}
+h2{background-image:linear-gradient(90deg,#fff,var(--sky),var(--teal))}
+.contact h2{background-image:linear-gradient(90deg,#fff,var(--sky))}
+.lead-dark{color:#ddd5f7}
+.card,.cards>.card:nth-child(n),.feature{background:rgba(255,255,255,.07);box-shadow:0 10px 30px rgba(0,0,0,.4);color:var(--ink)}
+.card:hover{box-shadow:0 18px 42px rgba(106,61,240,.55)}
+.card h3,.timeline h4{color:#fff}
+.timeline{border-left-color:var(--teal)}
+.when{color:var(--teal)}
+.note{color:var(--muted)}
+.tags li{color:#fff}
+.tags li:nth-child(5n+1){background:rgba(30,107,255,.3)}
+.tags li:nth-child(5n+2){background:rgba(0,224,192,.22)}
+.tags li:nth-child(5n+3){background:rgba(106,61,240,.4)}
+.tags li:nth-child(5n+4){background:rgba(255,93,143,.28)}
+.tags li:nth-child(5n){background:rgba(255,180,0,.25)}
+.tags li:hover{background:var(--teal);color:var(--bg);border-color:var(--teal)}
+.btn.ghost.dark{color:var(--sky);border-color:var(--teal)}
+.btn.ghost.dark:hover{background:var(--teal);color:var(--bg)}
+.btn.primary:nth-of-type(2){background:linear-gradient(90deg,var(--violet),var(--coral));color:#fff}
+.banner{border-color:var(--violet);box-shadow:0 14px 40px rgba(106,61,240,.5)}
+.skip{color:var(--bg)}
+footer{background:#0d0620;color:var(--muted)}
+
+.embeds{display:grid;gap:1.6rem;margin-top:1.6rem}
+.embed iframe{display:block;width:100%;height:600px;border:2px solid var(--violet);border-radius:14px;margin:1rem 0;background:#0d0620}
+.embed .btn{margin-top:.2rem}
+@media (max-width:820px){.embed iframe{height:520px}}
+
+/* ===== Morado más oscuro, degradado ===== */
+:root{--bg:#0b0520;--bg2:#13093a}
+body{background:linear-gradient(180deg,#0b0520 0%,#13093a 50%,#0b0520 100%);background-attachment:fixed}
+.nav{background:rgba(11,5,32,.96)}
+.hero{background-image:linear-gradient(120deg,#0b0520,#1c0b52,#34148a,#4b1fa8,#1c0b52,#0b0520)}
+#sobre-mi{background:linear-gradient(180deg,#0b0520,#13093a)}
+#experiencia{background:linear-gradient(180deg,#13093a,#1d0e57)}
+#competencias{background:linear-gradient(180deg,#1d0e57,#120838)}
+#proyectos{background:linear-gradient(135deg,#120838,#220f66,#0c2140)}
+#formacion{background:linear-gradient(180deg,#0c2140,#13093a)}
+.contact{background-image:linear-gradient(120deg,#13093a,#34148a,#701f6e,#34148a,#13093a)}
+.card,.cards>.card:nth-child(n),.feature{background:rgba(255,255,255,.05)}
+footer{background:#060213}
+
+.stats{background:linear-gradient(90deg,#1d0e57,#34148a,#1d0e57)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:1.8rem;padding-bottom:1.8rem}
+.stats p{margin:0;color:var(--sky);font-size:.97rem}
+.stats strong{display:block;font:700 1.9rem Sora,sans-serif;background:linear-gradient(90deg,var(--teal),var(--cyan),#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.quote blockquote{margin:0 0 .8rem;font-style:italic}
+.who{color:var(--teal);font-weight:600}
+#menu{gap:1.1rem}
+#menu a{font-size:.97rem}
+@media (max-width:820px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+.squares{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.squares>.card{aspect-ratio:1/1;display:flex;flex-direction:column;align-content:flex-start}
+.squares>.card h3{margin-bottom:.8rem}
+@media (max-width:520px){.squares>.card{aspect-ratio:auto}}
+
+/* ===== Paleta de la web original: negro violeta, rosa y turquesa ===== */
+:root{--bg:#0a0714;--panel:#150f2a;--line:#2a2150;--pink:#f0299a;--mint:#1fd1c0;--muted:#b9a6e0;--ink:#f1ecff;--teal:#1fd1c0;--violet:#8b5cf6}
+body{background:var(--bg);background-attachment:scroll;color:var(--ink)}
+.nav{background:rgba(10,7,20,.96);border-bottom:1px solid var(--line)}
+.brand{border-color:var(--pink)}
+#menu a:hover,#menu a.active{border-color:var(--pink)}
+.hero{background-image:linear-gradient(120deg,#0a0714,#1b0f3d,#3a1260,#1b0f3d,#0a0714)}
+.hero::before{background:var(--pink);opacity:.3}
+.hero::after{background:var(--mint);opacity:.25}
+.hero h1{background-image:linear-gradient(90deg,#fff,#ffc2e3,var(--mint),#fff)}
+.role{color:var(--mint)}
+.spec{color:#d8c8ff}
+.lead{color:#e4daf8}
+.photo{background:conic-gradient(var(--pink),var(--violet),var(--mint),var(--pink))}
+.photo img{border-color:var(--bg)}
+.ecg path{stroke:var(--pink);filter:drop-shadow(0 0 6px var(--pink))}
+#sobre-mi,#competencias,#formacion{background:var(--bg)}
+#experiencia,#proyectos{background:#0e0a1f}
+.contact{background-image:linear-gradient(120deg,#0e0a1f,#2a1260,#5a1470,#2a1260,#0e0a1f)}
+h2,.contact h2{background:none;color:#fff;-webkit-text-fill-color:#fff;display:block;border-left:6px solid var(--pink);padding-left:.7rem;line-height:1.1}
+h2::after,.contact h2::after{display:none}
+.card,.cards>.card:nth-child(n),.feature{background:var(--panel);border:1px solid var(--line);border-image:none;border-radius:16px;box-shadow:none;color:var(--ink)}
+.card:hover{border-color:var(--pink);box-shadow:0 12px 32px rgba(240,41,154,.25)}
+.card h3,.sub{color:var(--mint)}
+.timeline h4{color:#fff}
+.timeline{border-left-color:var(--line)}
+.timeline li:nth-child(odd)::before{background:var(--pink)}
+.timeline li:nth-child(even)::before{background:var(--mint)}
+.when{color:var(--muted)}
+.note,.who{color:var(--muted)}
+.checks li::before{background-color:var(--mint)}
+.tags li{color:var(--ink);border:1px solid var(--line)}
+.tags li:nth-child(3n+1){background:rgba(240,41,154,.16);border-color:rgba(240,41,154,.5)}
+.tags li:nth-child(3n+2){background:rgba(31,209,192,.14);border-color:rgba(31,209,192,.5)}
+.tags li:nth-child(3n){background:rgba(139,92,246,.2);border-color:rgba(139,92,246,.55)}
+.tags li:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
+.btn.primary,.btn.primary:nth-of-type(2){background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 0 22px rgba(240,41,154,.45)}
+.btn.primary:hover{background:#ff4fb0;border-color:#ff4fb0;box-shadow:0 0 30px rgba(240,41,154,.7)}
+.btn.ghost,.btn.ghost.dark{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.btn.ghost:hover,.btn.ghost.dark:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.badge{background:var(--pink);color:#fff}
+.contact-list a{color:#ffd0ea}
+footer{background:#06040e;color:var(--muted)}
+
+/* ===== Certificaciones, transiciones y responsive ===== */
+.cert-list{list-style:none;margin:0 0 1.6rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.8rem}
+.cert-list li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;line-height:1.45;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.cert-list li:hover{transform:translateY(-4px);border-color:var(--pink);box-shadow:0 10px 26px rgba(240,41,154,.22)}
+.sub{margin:1.8rem 0 .9rem;font-size:1.25rem}
+.nav{transition:box-shadow .4s,background .4s}
+.nav.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.55)}
+#menu a{transition:border-color .3s,color .3s}
+#menu a:hover{color:var(--mint)}
+.card,.btn,.tags li,.timeline li::before{transition-timing-function:cubic-bezier(.2,.7,.2,1)}
+.card{transition-duration:.4s}
+.js .reveal{transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .4s}
+.js .reveal.in{transform:none}
+.section{padding:clamp(3rem,7vw,4.5rem) 0}
+.hero{padding-top:clamp(3rem,8vw,4.5rem)}
+img{max-width:100%}
+@media (max-width:820px){
+  .actions .btn{flex:1 1 100%;text-align:center}
+  .hero h1{font-size:clamp(2rem,9vw,2.8rem)}
+  .photo-wrap{margin-bottom:.5rem}
+}
+@media (prefers-reduced-motion:reduce){.cert-list li,.nav,#menu a{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="Melissa Zamorano, inicio">MZ</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="role">Tecnóloga en Informática Biomédica | TENS</p>
+      <h1>Melissa Zamorano Levy</h1>
+      <p class="spec">Consultoría Funcional HIS (TrakCare, SIDRA) | Salud Digital | Interoperabilidad HL7-FHIR</p>
+      <p class="lead">Profesional con formación clínica y tecnológica, orientada a conectar los procesos asistenciales con los sistemas de información en salud. Interesada en la implementación, soporte funcional, interoperabilidad y mejora continua de los sistemas clínicos.</p>
+      <div class="actions">
+        <a class="btn primary" href="CV_Informatica_Biomedica_Melissa_Zamorano.pdf" download>Descargar CV Informática Biomédica</a>
+        <a class="btn primary" href="CV_TENS_Melissa_Zamorano.pdf" download>Descargar CV TENS</a>
+        <a class="btn ghost" href="#contacto">Contactar</a>
+      </div>
+    </div>
+    <figure class="photo-wrap">
+      <div class="photo"><img src="img_perfil.png" alt="Retrato de Melissa Zamorano" width="360" height="360"></div>
+      <img class="cruz" src="cruz_informatica_biomedica.png" alt="Cruz de informática biomédica" width="90" height="90">
+    </figure>
+  </div>
+  <svg class="ecg" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 40H300l20-4 15 4h40l12-30 14 62 14-52 10 20h50l20-8 20 8h685" />
+  </svg>
+</section>
+
+<section class="section" id="sobre-mi">
+  <div class="wrap">
+    <h2>Sobre mí</h2>
+    <p class="lead-dark">Tecnóloga en Informática Biomédica y TENS, con 16 años de experiencia clínica en unidades críticas y más de 600 usuarios capacitados en la puesta en marcha de TrakCare.</p>
+    <div class="cards two">
+      <article class="card"><h3>Informática Biomédica</h3><ul class="checks"><li>Implementación y soporte funcional de HIS.</li><li>Pruebas UAT e incidencias.</li><li>Interoperabilidad HL7-FHIR.</li></ul></article>
+      <article class="card"><h3>Experiencia clínica TENS</h3><ul class="checks"><li>UCI, UPC y cuidados críticos.</li><li>Atención prehospitalaria.</li><li>Registro clínico con criterio asistencial.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experiencia">
+  <div class="wrap">
+    <h2>Experiencia</h2>
+    <div class="cards two">
+      <article class="card"><h3>Salud digital</h3><ol class="timeline"><li><span class="when">Nov 2024 – May 2026</span><h4>Consultora Funcional HIS, Layner Spa: TrakCare y SIDRA en hospitales públicos</h4></li><li><span class="when">Oct – Dic 2024</span><h4>Gestión de registros clínicos, Clínica Dávila</h4></li><li><span class="when">Ago – Nov 2023</span><h4>Analista QA funcional (práctica), Browse Chile</h4></li></ol></article>
+      <article class="card"><h3>Clínica TENS</h3><ol class="timeline"><li><span class="when">2015 – actualidad</span><h4>Traslado de pacientes críticos, ambulancias privadas</h4></li><li><span class="when">2025</span><h4>Neurorrehabilitación, Clínica Hogar Buena Salud</h4></li><li><span class="when">2019 – 2020</span><h4>UPC, Clínica Los Andes</h4></li><li><span class="when">2017 – 2018</span><h4>Pediatría, Hospital Josefina Martínez</h4></li><li><span class="when">2011 – 2015</span><h4>UPC, UCI y Cardiología, Hospital Clínico FACh</h4></li></ol></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <article class="card feature">
+      <p class="badge">Prototipo educativo en desarrollo</p>
+      <h3>MeliHealth HIS</h3>
+      <p>Prototipo educativo de sistema de información hospitalaria orientado al aprendizaje de procesos clínicos, validación funcional e interoperabilidad.</p>
+      <ul class="tags"><li>Gestión de pacientes</li><li>Admisión</li><li>Atención clínica</li><li>Hospitalización</li><li>Enfermería</li><li>Farmacia</li><li>Laboratorio</li><li>Gestión de usuarios</li><li>Roles y permisos</li><li>Auditoría</li><li>Interoperabilidad HL7-FHIR</li></ul>
+      <div class="actions">
+        <a class="btn ghost dark" href="modulos-his">Mapa de módulos HIS</a>
+        <a class="btn ghost dark" href="mapa-roles-his">Mapa de roles</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="formacion">
+  <div class="wrap">
+    <h2>Formación</h2>
+    <div class="cards squares">
+      <article class="card"><h3>Tecnóloga en Informática Biomédica</h3><p>Duoc UC, 2024</p></article>
+      <article class="card"><h3>Técnico de Nivel Superior en Enfermería</h3><p>Duoc UC, 2010</p></article>
+      <article class="card"><h3>Evaluación de Proyectos TI</h3><p>Pontificia Universidad Católica de Chile, 2024</p></article>
+      <article class="card"><h3>Idiomas</h3><p>Español nativo. Inglés intermedio técnico.</p></article>
+    </div>
+    <h3 class="sub">Certificaciones internacionales OPS/PAHO</h3>
+    <ul class="cert-list"><li>Serie I de Webinars Certificables sobre Salud Digital (2025)</li><li>Acceso y uso de la información científica en salud</li><li>Sistemas de información en salud</li><li>Interoperabilidad FHIR</li><li>Clasificación CIE-11</li><li>Control de infecciones en emergencias</li><li>Monitoreo en APS</li><li>Higiene de manos</li></ul>
+    <h3 class="sub">Cursos Cerp</h3>
+    <ul class="cert-list"><li>Curso ACLS (Soporte vital cardiovascular avanzado)</li><li>Curso IAAS (Infecciones asociadas a la atención de salud)</li></ul>
+  </div>
+</section>
+
+<section class="section contact" id="contacto">
+  <div class="wrap narrow">
+    <h2>Contacto</h2>
+    <ul class="contact-list">
+      <li><a href="mailto:melissazamoranolevy34@gmail.com">melissazamoranolevy34@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/melissaz-7713a4217" rel="noopener" target="_blank">LinkedIn</a></li>
+      <li><a href="https://wa.me/56958758398" rel="noopener" target="_blank">WhatsApp +56 9 5875 8398</a></li>
+      <li>Región Metropolitana, Chile</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><strong>Melissa Zamorano Levy</strong></p>
+  <p>Informática Biomédica | Salud Digital</p>
+</footer>
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var menu = document.getElementById('menu');
+  btn.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  var links = document.querySelectorAll('#menu a');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) {
+        links.forEach(function (l) {
+          l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(function (s) { io.observe(s); });
+})();
+
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  var els=document.querySelectorAll('.card,.lead-dark,.checks li,.contact-list li,.timeline li,.cert-list li');
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target);}});},{threshold:.15});
+  els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4)*90+'ms';o.observe(el);});
+})();
+
+(function(){
+  var n=document.querySelector('.nav');
+  function f(){n.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',f,{passive:true});f();
+})();
+</script>
+</body>
+</html>
